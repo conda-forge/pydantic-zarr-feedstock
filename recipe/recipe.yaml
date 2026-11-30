@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: pydantic-zarr
-  version: "0.11.0"
+  version: "0.12.0"
   python_min: '3.12'
 
 package:
@@ -11,7 +11,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/pydantic_zarr-${{ version }}.tar.gz
-  sha256: 04598e5242ebb9094ca0bbf7c2fe50ff8a7efc1d0473eb7355d3a7841bfe786f
+  sha256: 6c83ffdd790a60fb273242656c7e260a08c789486693457b4dcfb5d4d8d42b0b
 
 build:
   number: 0
@@ -29,7 +29,7 @@ requirements:
     - pydantic >=2.12
     - numpy >=2.0.0
     - packaging >=21.0
-    - zarr-metadata >=0.8.0
+    - zarr-metadata >=0.9.0
     - typing_extensions >=4.6
   run_constraints:
     - zarr >=3.0.0
